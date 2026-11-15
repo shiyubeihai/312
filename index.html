@@ -182,6 +182,12 @@ html[data-theme="dark"] .ann-h.b{background:rgba(90,150,196,.30)}
 }
 @media (min-width:760px){ body{background:#EDEAE4} .app{box-shadow:0 0 30px rgba(0,0,0,.08);min-height:100vh} .top{max-width:720px;margin:0 auto} }
 </style>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="312核心">
+
 </head>
 <body>
 <div class="app" id="app"></div>
@@ -4687,6 +4693,14 @@ function shell(){
 }
 function openSearch(){ $("#searchSheet").classList.add("on"); setTimeout(()=>$("#q").focus(),50); }
 shell(); route();
+</script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function(){
+    navigator.serviceWorker.register("./sw.js").catch(function(){});
+  });
+}
 </script>
 </body>
 </html>
