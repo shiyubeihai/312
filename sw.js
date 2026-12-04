@@ -1,4 +1,4 @@
-const CACHE = "core312-v3";
+const CACHE = "core312-v4";
 const ASSETS = [
   "./",
   "./index.html",
