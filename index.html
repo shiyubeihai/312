@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#8B1E3F">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<title>312核心 v1.7 · 心理学考研复习</title>
+<title>312核心 v1.8 · 心理学考研复习</title>
 <style>
 :root{
   --bg:#F7F5F1; --card:#FFFFFF; --ink:#1E1E1E; --sub:#6B665E; --line:#E6E1D8;
@@ -2628,6 +2628,17 @@ html[data-theme="dark"] .ann-h.b{background:rgba(90,150,196,.30)}
 <b>② 每个自变量是否在同一批被试身上施加全部水平</b>：全是 → 被试内；全否 → 被试间；部分是 → <b>混合</b>（须分别说明哪个间哪个内）<br>
 <b>③ 被试能否随机分配</b>：不能（原有班级、临床组）→ 准实验<br>
 <b>④ 有无前测、对照如何设</b>：担心前测敏感化 → 所罗门四组；无对照 → 前实验</div>
+<h2>2×2 与 2×2×3 怎么读</h2>
+<table>
+<thead><tr><th>项目</th><th>2×2</th><th>2×2×3</th></tr></thead>
+<tbody>
+<tr><td class="k">因素数</td><td>2 个，各 2 水平</td><td>3 个：前两个各 2 水平，第三个 3 水平</td></tr>
+<tr><td class="k">处理组合</td><td>4 个</td><td>12 个</td></tr>
+<tr><td class="k">主效应</td><td>2 个</td><td>3 个</td></tr>
+<tr><td class="k">交互作用</td><td>1 个（A×B）</td><td>4 个（3 个两因素 + 1 个三因素）</td></tr>
+<tr><td class="k">需报告的 F 检验</td><td>3 个（2 主 + 1 交互）</td><td><b>7 个（3 主 + 3 两因素 + 1 三因素）</b></td></tr>
+</tbody></table>
+<div class="fm"><b>2×2×3 不能只写数字</b>：还要说明哪个因素对应哪个数字、各自水平是什么、因素是<b>被试间 / 被试内 / 混合</b>。同样写“2×2×3”，全被试间（12 组）、全被试内（每人 12 个条件）、两间一内、一间两内，统计误差项和样本量完全不同。</div>
 <h2>符号体系与所罗门四组</h2>
 <p><b>符号</b>　X＝处理；O＝观测；R＝随机分配；下标表示第几次观测或第几组。</p>
 <table class="tbl">
@@ -3551,6 +3562,17 @@ P 是目标比例（绝对阈限用 0.50，差别阈限两类反应用 0.75 / 0.
 </table>
 <p>任意正态 → <span class="fx">z＝(X−μ)/σ</span> → 标准正态（μ＝0，σ＝1）→ 查表求面积。</p>
 <p><b>单侧临界值</b>：z＝1.645 以上 5%；1.96 以上 2.5%；2.58 以上 0.5%。</p>
+<h2>二项分布</h2>
+<table>
+<thead><tr><th>项目</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td class="k">适用条件</td><td>n 次独立重复试验；每次只有“成功 / 失败”两种结果；每次成功概率 p 恒定</td></tr>
+<tr><td class="k">记号与分布律</td><td><span class="fx">X～B(n,p)</span>，q＝1−p；<span class="fx">P(X＝k)＝C(n,k)·p<sup>k</sup>·q<sup>n−k</sup></span></td></tr>
+<tr><td class="k">期望与方差</td><td><span class="fx">E(X)＝np</span>；<span class="fx">D(X)＝npq</span>；σ＝√(npq)</td></tr>
+<tr><td class="k">近似</td><td><b>np≥5 且 nq≥5</b> → 近似正态 N(np, npq)；n 大、p 小（np≤5 或 p＜0.1）→ 泊松 λ＝np</td></tr>
+</tbody></table>
+<div class="fm"><b>形状与特例</b>：p＝0.5 对称；p＜0.5 右偏（正偏）；p＞0.5 左偏（负偏）。n＝1 时退化为 0-1 分布，E＝p、D＝pq。<br>
+<b>比率</b>：样本比率 p̂＝X/n，E(p̂)＝p，SE(p̂)＝√(pq/n)——这是比率区间估计的来源。</div>
 <h2>抽样分布</h2>
 <p><span class="k">总体分布</span>　总体中所有个体的分数分布。<br>
 <span class="k">样本分布</span>　一次抽样所得 n 个分数的分布。<br>
@@ -3644,6 +3666,14 @@ P 是目标比例（绝对阈限用 0.50，差别阈限两类反应用 0.75 / 0.
 <div class="fm"><b>α 与 β 的关系</b>：n 固定时，<b>α 减小则 β 增大</b>。<br>
 要同时减小，只能<b>增大样本量</b>或<b>增大效应量（减小误差变异）</b>。</div>
 <p><b>影响效力的因素</b>：效应量↑、n↑、α↑、改用单侧、误差变异↓ → 效力↑。</p>
+<h2>样本量估算：两种“最低”</h2>
+<table>
+<thead><tr><th>口径</th><th>含义</th><th>典型数字 / 做法</th></tr></thead>
+<tbody>
+<tr><td class="k">理论最低</td><td>让误差 df＞0，统计量能算出来即可</td><td>2×2 被试间每格至少 2 人 → N＝8；2×2×3 每格至少 2 人 → N＝24；被试内 1 人也能跑完条件，但没有推断意义</td></tr>
+<tr><td class="k">功效最低</td><td>保证 power≥.80 所需的样本量</td><td>由效应量、α、power、要检验效应的 df 决定；<b>按最难检验的效应（通常 df 最大的交互）取最大 N</b></td></tr>
+</tbody></table>
+<div class="fm"><b>口诀</b>：格数定可行，效应定样本，<b>df 大者说了算</b>；被试内省样本，但别忘顺序平衡与流失率。<br>实际研究用 G*Power / R / jamovi 做功效分析；考试只要会判断“哪个效应最费样本”和“被试内为什么更省”。</div>
 <h2>p 值与效应量</h2>
 <p><span class="k">p 值</span>　在 H₀ 为真的前提下，得到当前观测结果或更极端结果的概率。<b>p 不是“H₀ 为真的概率”</b>，也不是“结论错误的概率”，更不是效应大小。</p>
 <p><span class="k">效应量 d</span>　<span class="fx">d＝(M−μ)／σ</span>，表示相差几个标准差。<b>0.2 小、0.5 中、0.8 大</b>。</p>
@@ -4056,6 +4086,26 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <ul class="less"><li>兴趣：斯特朗—坎贝尔（SCII）· 霍兰德职业兴趣（SDS）</li><li>态度：<b>李克特总加量表</b>（5 点式）· 瑟斯顿等距量表 · 博格达斯社会距离量表</li></ul></li>
 <li><b>使用伦理</b>：资格限制 · 保密 · 不滥用分数 · 结合多源信息解释</li>
 </ul></div>
+<h2>自陈量表专题：四种编制方法</h2>
+<table>
+<thead><tr><th>方法</th><th>核心操作</th><th>代表测验</th><th>优缺点</th></tr></thead>
+<tbody>
+<tr><td class="k">逻辑分析法</td><td>按某种人格理论确定特质 → 逻辑推理编题、选题、组卷</td><td>EPPS、JAS、MAS</td><td>理论明确、结构系统；<b>表面效度高，易伪装</b></td></tr>
+<tr><td class="k">因素分析法</td><td>大样本施测大量题目 → 因素分析聚类 → 命名因素、组成同质量表</td><td>16PF、EPQ、NEO</td><td>实证、同质性高；依赖样本，因素命名主观</td></tr>
+<tr><td class="k">经验效标法</td><td>设效标组与对照组 → 选能区分两组的题目</td><td>MMPI、CPI</td><td>实证区分度高、临床实用；缺理论，效标样本影响大</td></tr>
+<tr><td class="k">综合法</td><td>逻辑编题 + 经验效标筛选 + 因素分析编同质量表；保留<b>效标效度高、表面效度低</b>的题</td><td>JPI</td><td>兼顾理论、结构与实证；程序复杂、成本高</td></tr>
+</tbody></table>
+<div class="fm"><b>口诀</b>：E 爱逻辑、16 因素、M 经验、J 综合。综合法“保留效标效度高但表面效度低”的题目，正是为了抑制伪装与社会赞许。</div>
+<h2>反应定势 vs 反应风格</h2>
+<table>
+<thead><tr><th>维度</th><th>反应定势</th><th>反应风格</th></tr></thead>
+<tbody>
+<tr><td class="k">与题目内容</td><td><b>有关</b>，围绕内容“装好 / 装坏”</td><td><b>无关</b>，作答方式本身成为习惯</td></tr>
+<tr><td class="k">性质</td><td>有意识 / 半有意，情境性较强</td><td>无意识、类特质、跨情境稳定</td></tr>
+<tr><td class="k">典型细类</td><td>社会赞许、装坏 / 诈病、伪装</td><td>默认倾向、极端反应、趋中、弹性</td></tr>
+<tr><td class="k">控制</td><td>匿名、迫选题、降低表面效度；用 L/F/K 效度量表识别</td><td>正反向计分题各半、增加题量、平衡量表结构</td></tr>
+</tbody></table>
+<p class="tip"><b>易错</b>默认倾向“不管问什么都答是”属<b>反应风格</b>；社会赞许要先理解题目再“装好”，属<b>反应定势</b>。判断核心：是否与题目内容有关。</p>
 <h2>关键概念</h2>
 <table>
 <thead><tr><th>概念</th><th>含义</th><th>易错 / 考点</th></tr></thead><tbody>
@@ -4221,8 +4271,16 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <p class="tip"><b>不要做三方横向对比</b>：格式塔讲组织、FIT 讲绑定、拓扑讲基元，层次不同；硬比「谁对谁错」是伪问题。考试分别考格式塔原则和 FIT，不会要求三者对比。</p>
 </div></template>
 
-<template id="doc-appx-6" data-subject="appx"><div class="doc" data-title="版本与资料说明"><p class="lead">312核心 v1.7 · 2026-12-11。本页说明这一版改了什么、资料从哪里来、哪些地方做过纠错。</p>
-<h3 class="sec"><span>一</span>v1.7 新增 / 修订（2026-12-11）</h3>
+<template id="doc-appx-6" data-subject="appx"><div class="doc" data-title="版本与资料说明"><p class="lead">312核心 v1.8 · 2026-12-13。本页说明这一版改了什么、资料从哪里来、哪些地方做过纠错。</p>
+<h3 class="sec"><span>一</span>v1.8 新增 / 修订（2026-12-13）</h3>
+<ul class="mini">
+<li><b>统计 S2</b>：补二项分布（适用条件、分布律、E/D、正态/泊松近似、比率标准误）。</li>
+<li><b>统计 S3</b>：补样本量估算的两种“最低”与“df 大者说了算”。</li>
+<li><b>测量 M4</b>：补自陈量表四种编制方法 + 反应定势/反应风格。</li>
+<li><b>实验 E3</b>：补 2×2 与 2×2×3 的效应数与读法（2×2×3 为 7 个 F，不是 8 个）。</li>
+<li><b>附录 H</b>：新增实验范式与仪器速查总表（范式—IV→DV—结论—星级；仪器—测量对象—考点）。</li>
+</ul>
+<h3 class="sec"><span>二</span>v1.7 新增 / 修订（2026-12-11）</h3>
 <ul class="mini">
 <li><b>实验 E5 学科史</b>：补四流派对比表（构造主义 / 行为主义 / 格式塔 / 信息加工）与方法论三次转向。</li>
 <li><b>实验 E12 注意</b>：补 Flanker 与 Simon 两个冲突范式。</li>
@@ -4230,7 +4288,7 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>实验 E3</b>：补拉丁方奇偶规则（奇数一个方阵，偶数两个方阵）。</li>
 <li><b>实验 E13 模板</b>：补情绪/风险决策工具箱（BART、IGT、延迟折扣、DOSPERT；安慰剂组、状态版 PANAS、操纵检查）。</li>
 </ul>
-<h3 class="sec"><span>二</span>v1.6 新增 / 修订（2026-12-11）</h3>
+<h3 class="sec"><span>三</span>v1.6 新增 / 修订（2026-12-11）</h3>
 <ul class="mini">
 <li><b>统计 S1</b>：补肯德尔 W 和谐系数（W / U / τ 辨析、无重复与重复等级公式、χ² 显著性）。</li>
 <li><b>测量 M3</b>：补内容参照（标准 / 范围参照）与常模参照对照，区分百分等级与正确百分数。</li>
@@ -4238,7 +4296,7 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>统计 S6</b>：非参数表补中数检验，并说明其效力低于秩和检验。</li>
 <li><b>实验 exp-7</b>：补差别阈限直线内插公式与完整算例（75% / 25% 点）。</li>
 </ul>
-<h3 class="sec"><span>三</span>v1.5 新增 / 修订（2026-12-07）</h3>
+<h3 class="sec"><span>四</span>v1.5 新增 / 修订（2026-12-07）</h3>
 <ul class="mini">
 <li><b>普心 07 思维</b>：表象与想象完整块（表象三特征、心理旋转 / 扫描、双重编码、想象功能与种类、黏合 / 夸张 / 典型化）。</li>
 <li><b>普心 10 动机</b>：SDT 外部动机内化四调节（外部→内摄→认同→整合→内部动机）与三种基本需要。</li>
@@ -4249,7 +4307,7 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>发展 发00</b>：发展心理学史时间轴（普莱尔 1882、霍尔、何林渥斯 1927、1957 年鉴、贝尔特斯）。</li>
 <li><b>版面修正</b>：清理模板末尾空的 sec / chap 分隔符与多余空行；发展史时间轴改为双列，减少空白占用。</li>
 </ul>
-<h3 class="sec"><span>四</span>v1.4 新增 / 修订（2026-12-06）</h3>
+<h3 class="sec"><span>五</span>v1.4 新增 / 修订（2026-12-06）</h3>
 <ul class="mini">
 <li><b>发展 发19b</b>：儿童脑机能与脑电发展（5–6 岁 α/θ 斗争、13–14 岁结束、脑重、枕颞顶额、单侧化、EEG 基础）。</li>
 <li><b>教育 教28</b>：心智技能三理论（加里培林五阶段、冯忠良三阶段、安德森三阶段）及对应关系。</li>
@@ -4260,14 +4318,14 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>测量 M3</b>：补大写 D（项目区分度）与小写 d（效应量）对照。</li>
 <li><b>统计 S6</b>：补非参数家族边界（χ²、Spearman；Wilcoxon signed-rank / rank-sum）。</li>
 </ul>
-<h3 class="sec"><span>五</span>v1.3 新增 / 修订（2026-12-04）</h3>
+<h3 class="sec"><span>六</span>v1.3 新增 / 修订（2026-12-04）</h3>
 <ul class="mini">
 <li><b>实验 E12 情绪</b>：补三类测量指标（生理 / 表情 / 主观行为）、诱导 / Stroop / 启动三范式、IAPS 的材料定位、四种情绪理论因果链。</li>
 <li><b>实验 E12 注意</b>：补“注意七范式”总表（双耳分听、Stroop、线索化、视觉搜索、RSVP、负启动、持续注意）的自变量、指标与结论。</li>
 <li><b>教育 教11 建构主义</b>：补三观、思想渊源谱系（哲学 / 心理学 / 教育学），并标出“杜威属于、桑代克不属于”的真题辨析。</li>
 <li><b>统计 S1 相关</b>：补二列相关、φ 相关（含四格表公式与 φ²＝χ²/n）和“四种相关决策树”。</li>
 </ul>
-<h3 class="sec"><span>六</span>v1.2 新增 / 修订（2026-12-04）</h3>
+<h3 class="sec"><span>七</span>v1.2 新增 / 修订（2026-12-04）</h3>
 <ul class="mini">
 <li><b>实验 E2</b>：控制六法统一为消除、恒定、抵消平衡、匹配、随机化、统计控制；抵消平衡下含 ABBA / 组间 / 拉丁方。</li>
 <li><b>实验 E3</b>：补符号体系（X / O / R）与所罗门四组四行排法、读法。</li>
@@ -4277,7 +4335,7 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>统计 S3/S5</b>：补 2×2 错误表与 ω² 校正说明。</li>
 <li><b>附录 G</b>：交互作用判定（平行线、差值差、简单效应）。</li>
 </ul>
-<h3 class="sec"><span>七</span>v1.1 新增（正文）</h3>
+<h3 class="sec"><span>八</span>v1.1 新增（正文）</h3>
 <ul class="mini">
 <li><b>普心 06 记忆</b>：DRM 范式由一段话扩为完整考点（流程、结果、两套解释、易错）。</li>
 <li><b>普心 10 动机</b>：补「外部奖励不总是有害」——控制性 vs 信息性、CET、三个经典实验、边界。</li>
@@ -4289,7 +4347,7 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>教育 学习理论</b>：补「经典 vs 操作」「巴甫洛夫 → 班杜拉」两张对比表。</li>
 <li><b>普心 03 注意</b>：衰减模型标为「中期」，补注意分配条件与 Stroop 证据。</li>
 </ul>
-<h3 class="sec"><span>八</span>附录（本部分）</h3>
+<h3 class="sec"><span>九</span>附录（本部分）</h3>
 <ul class="mini">
 <li><b>TAT 与投射测验</b>：编制、张数、施测、需要—压力、罗夏对比、评价。</li>
 <li><b>CHC 与智力理论演进</b>：三层编号、三代演进、五组易混对比。</li>
@@ -4297,8 +4355,9 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>教育动机</b>：成就目标三分法、竞争双刃剑、SDT 与游戏化背景。</li>
 <li><b>知觉理论关系</b>：格式塔 / FIT / 拓扑的层次说明。</li>
 <li><b>交互作用判定</b>：平行线、差值差、简单效应；单因素无交互。</li>
+<li><b>实验范式与仪器速查</b>：范式—IV→DV—结论—星级；仪器—测量对象—考点。</li>
 </ul>
-<h3 class="sec"><span>九</span>纠错记录</h3>
+<h3 class="sec"><span>十</span>纠错记录</h3>
 <ul class="mini">
 <li>吉尔福特三维结构：标准为 <b>5×4×6=120</b>，不是 6×4×6=144。</li>
 <li>沃森四卡片：标准规则为「元音 → 偶数」，正确翻 <b>A 和 7</b>，不是「字母 → 数字」。</li>
@@ -4306,11 +4365,11 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li>「原型匹配＝自上而下」不是标准结论，正文已改为「依赖已有知识经验，可联系自上而下」。</li>
 <li>实验 E2 控制六法：统一为「消除、恒定、抵消平衡、匹配、随机化、统计控制」；抵消平衡下含 ABBA / 组间抵消 / 拉丁方，匹配法单列。</li>
 </ul>
-<h3 class="sec"><span>十</span>资料与使用</h3>
+<h3 class="sec"><span>十一</span>资料与使用</h3>
 <p>正文与附录参考了现有框架卡、易混表、诊断手册、测量/实验讲义，以及 2026-11-10 至 11-15 的播客 PDF。播客由 AI 生成，已按教材口径核对；仍建议以教材与真题为准。</p>
 <p><b>使用顺序</b>：先正文五科，再按需查附录；附录不计入「已掌握」进度，不要求逐页背诵。</p>
-<p><b>批注</b>：v1.7 在部分模块插入了新内容，旧批注的字符偏移可能移位；若发现高亮错位，清除该条重标即可。v1.0 / v1.2 / v1.3 / v1.4 / v1.5 / v1.6 备份保留，可回退。</p>
-<p class="foot">备份：<code>备份/312核心-v1.0-2026-11-15.html</code>、<code>备份/312核心-v1.2-2026-12-04.html</code>、<code>备份/312核心-v1.3-2026-12-04.html</code>、<code>备份/312核心-v1.4-2026-12-06.html</code>、<code>备份/312核心-v1.5b-2026-12-11.html</code>、<code>备份/312核心-v1.6-2026-12-11.html</code>。本版只改内容与附录，不改批注与进度数据结构（localStorage 键仍为 <code>core312.v1</code>）。</p>
+<p><b>批注</b>：v1.8 在部分模块插入了新内容，旧批注的字符偏移可能移位；若发现高亮错位，清除该条重标即可。v1.0 / v1.2 / v1.3 / v1.4 / v1.5 / v1.6 / v1.7 备份保留，可回退。</p>
+<p class="foot">备份：<code>备份/312核心-v1.0-2026-11-15.html</code>、<code>备份/312核心-v1.2-2026-12-04.html</code>、<code>备份/312核心-v1.3-2026-12-04.html</code>、<code>备份/312核心-v1.4-2026-12-06.html</code>、<code>备份/312核心-v1.5b-2026-12-11.html</code>、<code>备份/312核心-v1.6-2026-12-11.html</code>、<code>备份/312核心-v1.7-2026-12-11.html</code>。本版只改内容与附录，不改批注与进度数据结构（localStorage 键仍为 <code>core312.v1</code>）。</p>
 </div></template>
 
 <template id="doc-appx-7" data-subject="appx"><div class="doc" data-title="交互作用判定"><p class="lead">交互作用不属于“必须有的设计”，而是两个自变量联合作用的方式；多因素设计只是给了检验它的资格。判断核心：看“差值的差”，或看两条线是否平行。</p>
@@ -4338,6 +4397,81 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <p class="tip"><b>考法</b>　给图/给数据判断有无交互；把“A 对 B 的影响随 C 变化”翻译成“A×C 交互显著 + 简单效应”；实验设计题里把交互写进假设与统计段。</p>
 </div></template>
 
+<template id="doc-appx-8" data-subject="appx"><div class="doc" data-title="实验范式与仪器速查"><p class="lead">跨模块横向速查：范式细节见 E6–E12，本页只列“提出者—自变量→因变量—结论—星级”。星级表示复习优先级，不是真题逐年统计。</p>
+<h3 class="sec"><span>一</span>实验范式速查</h3>
+<table class="tbl">
+<thead><tr><th>范式（提出者）</th><th>自变量 → 因变量</th><th>结论 / 考点</th><th>星</th></tr></thead>
+<tbody>
+<tr><td colspan="4" class="k">注意</td></tr>
+<tr><td class="k">双耳分听 / 追随（Cherry、Broadbent、Treisman）</td><td>追随耳 / 非追随耳内容 → 非追随耳报告量</td><td>过滤器（全或无）vs 衰减（非全或无）</td><td class="c">★★★</td></tr>
+<tr><td class="k">Stroop（1935）</td><td>字义与墨色一致 / 不一致 → 颜色命名 RT</td><td>不一致更慢；自动化语义干扰控制</td><td class="c">★★★</td></tr>
+<tr><td class="k">Flanker（Eriksen）</td><td>中央目标与两侧干扰一致 / 不一致 → RT</td><td>不一致更慢；刺激—刺激冲突</td><td class="c">★★</td></tr>
+<tr><td class="k">Simon</td><td>刺激位置与按键位置一致 / 不一致 → RT</td><td>不一致更慢；刺激—反应冲突</td><td class="c">★★</td></tr>
+<tr><td class="k">线索化 / 返回抑制（Posner &amp; Cohen）</td><td>线索有效性、SOA → 靶 RT</td><td>短 SOA 易化；长 SOA 出现 IOR</td><td class="c">★★</td></tr>
+<tr><td class="k">视觉搜索（Treisman）</td><td>特征 / 联合搜索、干扰项数 → 搜索斜率</td><td>特征搜索平行；联合搜索系列</td><td class="c">★★★</td></tr>
+<tr><td class="k">RSVP / 注意瞬脱（Raymond）</td><td>T1–T2 时间间隔 → T2 正确率</td><td>lag 200–500 ms 内 T2 骤降</td><td class="c">★★</td></tr>
+<tr><td class="k">负启动（Tipper）</td><td>前试次干扰项是否成为当前靶 → RT</td><td>成为靶时 RT 延长；抑制机制</td><td class="c">★★★</td></tr>
+<tr><td class="k">心理不应期 PRP</td><td>S1–S2 的 SOA → RT2</td><td>SOA 短时 RT2 延长；中枢瓶颈</td><td class="c">★</td></tr>
+<tr><td colspan="4" class="k">记忆</td></tr>
+<tr><td class="k">部分报告法（Sperling）</td><td>全部 / 部分报告 → 报告量</td><td>感觉记忆容量大、消退快</td><td class="c">★★★</td></tr>
+<tr><td class="k">系列位置（Murdock）</td><td>词表位置、延迟 → 回忆率</td><td>U 型曲线；首因 / 近因分离</td><td class="c">★★★</td></tr>
+<tr><td class="k">Peterson &amp; Peterson（1959）</td><td>阻止复述的保持间隔 → 回忆率</td><td>18 s 后约 10%；短时记忆寿命</td><td class="c">★★</td></tr>
+<tr><td class="k">探测法（Waugh &amp; Norman, 1965）</td><td>间隔数字数、呈现速度 → 回忆率</td><td>遗忘主要由干扰造成，非消退</td><td class="c">★★</td></tr>
+<tr><td class="k">加工水平（Craik &amp; Lockhart）</td><td>浅 / 深加工 → 再认与回忆</td><td>深加工记忆更好</td><td class="c">★★★</td></tr>
+<tr><td class="k">DRM（Deese；Roediger &amp; McDermott）</td><td>关联词表 → 关键诱饵误报率</td><td>记忆是建构的，非录像</td><td class="c">★★★</td></tr>
+<tr><td class="k">误导信息（Loftus）</td><td>提问措辞 → 事后记忆报告</td><td>事后信息改写目击记忆</td><td class="c">★★★</td></tr>
+<tr><td class="k">词干补笔 / 实验性分离（Tulving）</td><td>学习任务 → 补笔完成率</td><td>内隐记忆保留，支持多重系统</td><td class="c">★★★</td></tr>
+<tr><td class="k">SRT 序列反应时</td><td>固定 / 随机序列 → RT 差</td><td>差值＝内隐学习量，常无外显意识</td><td class="c">★★</td></tr>
+<tr><td colspan="4" class="k">知觉</td></tr>
+<tr><td class="k">视崖（Gibson &amp; Walk）</td><td>深浅视觉悬崖 → 婴儿爬行行为</td><td>深度知觉有先天成分</td><td class="c">★★★</td></tr>
+<tr><td class="k">似动（Wertheimer, 1912）</td><td>两刺激 ISI → phi 报告</td><td>整体大于部分之和；格式塔起点</td><td class="c">★★★</td></tr>
+<tr><td class="k">McCollough 后效</td><td>颜色—方向适应 → 测试图形颜色</td><td>知觉含经验形成的联结</td><td class="c">★</td></tr>
+<tr><td class="k">CFS 持续闪烁抑制</td><td>掩蔽强度 → 突破抑制时间</td><td>无意识/情绪加工研究</td><td class="c">★</td></tr>
+<tr><td colspan="4" class="k">学习与行为</td></tr>
+<tr><td class="k">经典条件作用（Pavlov）</td><td>CS–US 配对 → CR</td><td>获得、消退、泛化、分化</td><td class="c">★★★</td></tr>
+<tr><td class="k">小阿尔伯特（Watson, 1920）</td><td>白鼠 + 声响配对 → 恐惧及泛化</td><td>情绪可条件化</td><td class="c">★★★</td></tr>
+<tr><td class="k">斯金纳箱</td><td>强化 / 惩罚安排 → 压杆率</td><td>行为由后果塑造；强化程式</td><td class="c">★★★</td></tr>
+<tr><td class="k">迷笼（Thorndike）</td><td>迷笼逃脱 → 逃脱时间</td><td>效果律、练习律、准备律</td><td class="c">★★</td></tr>
+<tr><td class="k">顿悟（Köhler）</td><td>黑猩猩取香蕉情境 → 解决方式</td><td>构造完形，非试误</td><td class="c">★★</td></tr>
+<tr><td class="k">潜伏学习（Tolman）</td><td>是否强化 → 迷宫错误数</td><td>无强化也学习；认知地图</td><td class="c">★★</td></tr>
+<tr><td class="k">波波玩偶（Bandura）</td><td>攻击榜样呈现 → 模仿攻击</td><td>观察学习、替代强化</td><td class="c">★★★</td></tr>
+<tr><td colspan="4" class="k">内隐社会认知与决策</td></tr>
+<tr><td class="k">IAT（Greenwald, 1998）</td><td>相容 / 不相容联合分类 → RT 差</td><td>差值反映内隐态度</td><td class="c">★★★</td></tr>
+<tr><td class="k">GNAT（Nosek &amp; Banaji）</td><td>目标类别配对 → d′</td><td>IAT 变式，用信号检测指标</td><td class="c">★★</td></tr>
+<tr><td class="k">EAST（De Houwer）</td><td>属性—按键匹配 → RT</td><td>IAT 变式</td><td class="c">★</td></tr>
+<tr><td class="k">BART（Lejuez）</td><td>气球充气 → 调整后平均充气数</td><td>行为冒险指标</td><td class="c">★★</td></tr>
+<tr><td class="k">IGT（Bechara）</td><td>好牌 / 坏牌选择 → 净分数</td><td>躯体标记假说；决策学习</td><td class="c">★★</td></tr>
+<tr><td class="k">延迟折扣</td><td>延迟时间、奖赏大小 → k 值</td><td>冲动性；k 右偏，检验前取对数</td><td class="c">★★</td></tr>
+</tbody></table>
+<h3 class="sec"><span>二</span>经典仪器速查</h3>
+<table class="tbl">
+<thead><tr><th>仪器</th><th>测量 / 研究什么</th><th>一句话考点</th></tr></thead>
+<tbody>
+<tr><td class="k">实体镜</td><td>双眼视差 → 立体知觉</td><td>惠斯通设计</td></tr>
+<tr><td class="k">动景盘</td><td>似动 / phi 现象</td><td>普拉提制造第一个动景盘</td></tr>
+<tr><td class="k">闪光融合仪</td><td>闪光临界融合频率 CFF</td><td>CFF 与疲劳、唤醒有关</td></tr>
+<tr><td class="k">视崖</td><td>婴儿深度知觉</td><td>吉布森与沃克；先天成分</td></tr>
+<tr><td class="k">速示器</td><td>短时呈现视觉刺激</td><td>知觉、注意广度、无觉察知觉</td></tr>
+<tr><td class="k">深度知觉仪</td><td>辐合角度 → 深度知觉</td><td>霍瓦—多尔曼；三针实验</td></tr>
+<tr><td class="k">混色轮</td><td>颜色混合、后效、主观色</td><td>颜色混合与视觉后效</td></tr>
+<tr><td class="k">棒框仪</td><td>场独立性 / 场依存性</td><td>威特金；忽略倾斜框调棒垂直</td></tr>
+<tr><td class="k">暗适应仪</td><td>暗适应过程</td><td>视紫红质恢复</td></tr>
+<tr><td class="k">两点阈限器</td><td>触觉两点阈</td><td>触觉绝对感受性</td></tr>
+<tr><td class="k">听力计</td><td>不同频率纯音阈限</td><td>听觉感受性</td></tr>
+<tr><td class="k">音笼</td><td>听觉空间定位</td><td>方位知觉</td></tr>
+<tr><td class="k">眼动仪</td><td>注视、眼跳、追随运动</td><td>阅读与注意研究</td></tr>
+<tr><td class="k">九洞仪</td><td>手部动作稳定性</td><td>注意稳定性；情绪紧张时震颤加大</td></tr>
+<tr><td class="k">双手协调器</td><td>注意分配与双手协调</td><td>沿异形槽移动，记时间与错误</td></tr>
+<tr><td class="k">警戒仪</td><td>持续注意下降</td><td>信号检测论可分离敏感性/偏向</td></tr>
+<tr><td class="k">记忆鼓</td><td>系列学习、对偶联想</td><td>缪勒与舒曼；固定间隔呈现</td></tr>
+<tr><td class="k">迷津</td><td>空间位置学习、学习曲线</td><td>托尔曼白鼠迷宫同源</td></tr>
+<tr><td class="k">镜画仪</td><td>手眼协调、动作技能形成</td><td>镜中描图；学习迁移</td></tr>
+<tr><td class="k">反应时测定仪</td><td>简单 / 选择 / 辨别 RT</td><td>与唐德斯 A/B/C 反应对应</td></tr>
+<tr><td class="k">皮肤电 / 皮温计</td><td>情绪唤醒、紧张程度</td><td>交感激活；主要测唤醒，不测效价</td></tr>
+</tbody></table>
+<div class="fm"><b>使用法</b>：先盖住“结论”列自测；再盖住“范式”列，看自变量/因变量反推范式名。仪器题抓“名称—测量对象—实验逻辑”三要素。</div>
+</div></template>
+
 <div class="annbar" id="annBar">
   <button class="ab" data-t="h" data-c="r"><i class="sw r"></i>高亮</button>
   <button class="ab" data-t="h" data-c="b"><i class="sw b"></i>高亮</button>
@@ -4351,7 +4485,7 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
   <div class="results" id="results"><div class="empty">输入关键词，跨五科与附录搜索</div></div>
 </div>
 <script>
-const DATA = [{"id":"psy","name":"普通心理学","short":"普心","color":"#8B1E3F","soft":"#FBF1F3","desc":"十三章框架 · 19 个补点 · 55 组辨析","modules":[{"id":"psy-01","no":"01","title":"心理学概述","tag":"框架"},{"id":"psy-02","no":"02","title":"心理和行为的生物学基础","tag":"框架"},{"id":"psy-03","no":"03","title":"意识和注意","tag":"框架 · 补点 · 辨析"},{"id":"psy-04","no":"04","title":"感觉","tag":"框架 · 辨析"},{"id":"psy-05","no":"05","title":"知觉","tag":"框架 · 补点 · 辨析"},{"id":"psy-06","no":"06","title":"记忆","tag":"框架 · 补点 · 辨析"},{"id":"psy-07","no":"07","title":"思维","tag":"框架 · 补点 · 辨析"},{"id":"psy-08","no":"08","title":"语言","tag":"框架"},{"id":"psy-09","no":"09","title":"情绪和情感","tag":"框架 · 补点 · 辨析"},{"id":"psy-10","no":"10","title":"动机与意志","tag":"框架"},{"id":"psy-11","no":"11","title":"能力","tag":"框架"},{"id":"psy-12","no":"12","title":"人格","tag":"框架 · 补点 · 辨析"},{"id":"psy-13","no":"13","title":"社会心理","tag":"框架"},{"id":"psy-meta","no":"考","title":"覆盖矩阵与七周计划","tag":"考情"}]},{"id":"dev","name":"发展心理学","short":"发展","color":"#2F6F5E","soft":"#EFF7F4","desc":"39 个背诵点 · 纵向总表 · 真题分布","modules":[{"id":"dev-a","no":"A","title":"总论与理论（发 01–18）","tag":"背诵"},{"id":"dev-b","no":"B","title":"分阶段（发 19–39）","tag":"背诵"},{"id":"dev-c","no":"C","title":"必背实验（发 40）","tag":"背诵"},{"id":"dev-d","no":"D","title":"高频简答 / 综合题（8 道，先背骨架）","tag":"背诵"},{"id":"dev-table","no":"表","title":"阶段 × 领域纵向总表","tag":"表格"},{"id":"dev-exam","no":"题","title":"真题考点分布与优先级","tag":"考情"}]},{"id":"edu","name":"教育心理学","short":"教育","color":"#3A5A8C","soft":"#F0F4FA","desc":"36 个背诵点 · 理论启示 · 教育真题","modules":[{"id":"edu-a","no":"A","title":"学习理论（教 01–12）","tag":"背诵"},{"id":"edu-b","no":"B","title":"学习动机（教 13–21）","tag":"背诵"},{"id":"edu-c","no":"C","title":"学习迁移（教 22–24）","tag":"背诵"},{"id":"edu-d","no":"D","title":"知识、技能与策略（教 25–31）","tag":"背诵"},{"id":"edu-e","no":"E","title":"品德、教学与教师（教 32–36）","tag":"背诵"},{"id":"edu-f","no":"F","title":"答题模板（照写即可）","tag":"背诵"},{"id":"edu-table","no":"表","title":"理论—启示速查表","tag":"表格"},{"id":"edu-exam","no":"题","title":"教育心理学考点分布","tag":"考情"}]},{"id":"exp","name":"实验心理学","short":"实验","color":"#A06A2C","soft":"#FBF5EC","desc":"E1–E12 精读 · 八段式模板 · 12 道例题","modules":[{"id":"exp-1","no":"01","title":"三章总览","tag":"精读"},{"id":"exp-2","no":"02","title":"变量与实验控制","tag":"精读"},{"id":"exp-3","no":"03","title":"实验设计类型","tag":"精读"},{"id":"exp-4","no":"04","title":"实验效度","tag":"精读"},{"id":"exp-5","no":"05","title":"概述 · 研究方法 · 伦理","tag":"精读"},{"id":"exp-6","no":"06","title":"反应时法","tag":"精读"},{"id":"exp-7","no":"07","title":"传统心理物理学与心理量表法","tag":"精读"},{"id":"exp-8","no":"08","title":"信号检测论","tag":"精读"},{"id":"exp-9","no":"09","title":"听觉实验与视觉实验","tag":"精读"},{"id":"exp-10","no":"10","title":"知觉实验","tag":"精读"},{"id":"exp-11","no":"11","title":"学习与记忆实验","tag":"精读"},{"id":"exp-12","no":"12","title":"情绪 · 注意 · 思维实验","tag":"精读"},{"id":"exp-e13-0","no":"13","title":"实验设计大题八段式模板","tag":"模板"},{"id":"exp-e13-1","no":"13","title":"设计八段式例题 12 道 · 评分要点","tag":"例题"},{"id":"exp-e13-2","no":"13","title":"8 周打卡表","tag":"打卡"}]},{"id":"sm","name":"统计与测量","short":"统测","color":"#6B5B7A","soft":"#F5F2F8","desc":"统计 S1–S6 · 测量 M1–M4","modules":[{"id":"stat-1","no":"S1","title":"描述统计","tag":"精读"},{"id":"stat-2","no":"S2","title":"概率与抽样分布","tag":"精读"},{"id":"stat-3","no":"S3","title":"参数估计与假设检验","tag":"精读"},{"id":"stat-4","no":"S4","title":"t 检验","tag":"精读"},{"id":"stat-5","no":"S5","title":"方差分析","tag":"精读"},{"id":"stat-6","no":"S6","title":"回归 · 卡方 · 非参数","tag":"精读"},{"id":"meas-1","no":"M1","title":"经典测验理论（CTT）与信度","tag":"精读"},{"id":"meas-2","no":"M2","title":"效度","tag":"精读"},{"id":"meas-3","no":"M3","title":"项目分析 · 常模与分数解释","tag":"精读"},{"id":"meas-4","no":"M4","title":"测验编制与常见心理测验","tag":"精读"}]},{"id":"appx","name":"附录 · 参考资料","short":"附录","color":"#7A6A58","soft":"#F7F4EF","desc":"补充专题 · 不计入进度","ref":true,"modules":[{"id":"appx-1","no":"A","title":"TAT 与投射测验","tag":"测量"},{"id":"appx-2","no":"B","title":"CHC 与智力理论演进","tag":"能力"},{"id":"appx-3","no":"C","title":"推理与判断偏差","tag":"思维"},{"id":"appx-4","no":"D","title":"教育动机：成就目标与游戏化","tag":"教育"},{"id":"appx-5","no":"E","title":"知觉理论关系：格式塔 / FIT / 拓扑","tag":"知觉"},{"id":"appx-6","no":"F","title":"版本与资料说明","tag":"说明"},{"id":"appx-7","no":"G","title":"交互作用判定","tag":"实验"}]}];
+const DATA = [{"id":"psy","name":"普通心理学","short":"普心","color":"#8B1E3F","soft":"#FBF1F3","desc":"十三章框架 · 19 个补点 · 55 组辨析","modules":[{"id":"psy-01","no":"01","title":"心理学概述","tag":"框架"},{"id":"psy-02","no":"02","title":"心理和行为的生物学基础","tag":"框架"},{"id":"psy-03","no":"03","title":"意识和注意","tag":"框架 · 补点 · 辨析"},{"id":"psy-04","no":"04","title":"感觉","tag":"框架 · 辨析"},{"id":"psy-05","no":"05","title":"知觉","tag":"框架 · 补点 · 辨析"},{"id":"psy-06","no":"06","title":"记忆","tag":"框架 · 补点 · 辨析"},{"id":"psy-07","no":"07","title":"思维","tag":"框架 · 补点 · 辨析"},{"id":"psy-08","no":"08","title":"语言","tag":"框架"},{"id":"psy-09","no":"09","title":"情绪和情感","tag":"框架 · 补点 · 辨析"},{"id":"psy-10","no":"10","title":"动机与意志","tag":"框架"},{"id":"psy-11","no":"11","title":"能力","tag":"框架"},{"id":"psy-12","no":"12","title":"人格","tag":"框架 · 补点 · 辨析"},{"id":"psy-13","no":"13","title":"社会心理","tag":"框架"},{"id":"psy-meta","no":"考","title":"覆盖矩阵与七周计划","tag":"考情"}]},{"id":"dev","name":"发展心理学","short":"发展","color":"#2F6F5E","soft":"#EFF7F4","desc":"39 个背诵点 · 纵向总表 · 真题分布","modules":[{"id":"dev-a","no":"A","title":"总论与理论（发 01–18）","tag":"背诵"},{"id":"dev-b","no":"B","title":"分阶段（发 19–39）","tag":"背诵"},{"id":"dev-c","no":"C","title":"必背实验（发 40）","tag":"背诵"},{"id":"dev-d","no":"D","title":"高频简答 / 综合题（8 道，先背骨架）","tag":"背诵"},{"id":"dev-table","no":"表","title":"阶段 × 领域纵向总表","tag":"表格"},{"id":"dev-exam","no":"题","title":"真题考点分布与优先级","tag":"考情"}]},{"id":"edu","name":"教育心理学","short":"教育","color":"#3A5A8C","soft":"#F0F4FA","desc":"36 个背诵点 · 理论启示 · 教育真题","modules":[{"id":"edu-a","no":"A","title":"学习理论（教 01–12）","tag":"背诵"},{"id":"edu-b","no":"B","title":"学习动机（教 13–21）","tag":"背诵"},{"id":"edu-c","no":"C","title":"学习迁移（教 22–24）","tag":"背诵"},{"id":"edu-d","no":"D","title":"知识、技能与策略（教 25–31）","tag":"背诵"},{"id":"edu-e","no":"E","title":"品德、教学与教师（教 32–36）","tag":"背诵"},{"id":"edu-f","no":"F","title":"答题模板（照写即可）","tag":"背诵"},{"id":"edu-table","no":"表","title":"理论—启示速查表","tag":"表格"},{"id":"edu-exam","no":"题","title":"教育心理学考点分布","tag":"考情"}]},{"id":"exp","name":"实验心理学","short":"实验","color":"#A06A2C","soft":"#FBF5EC","desc":"E1–E12 精读 · 八段式模板 · 12 道例题","modules":[{"id":"exp-1","no":"01","title":"三章总览","tag":"精读"},{"id":"exp-2","no":"02","title":"变量与实验控制","tag":"精读"},{"id":"exp-3","no":"03","title":"实验设计类型","tag":"精读"},{"id":"exp-4","no":"04","title":"实验效度","tag":"精读"},{"id":"exp-5","no":"05","title":"概述 · 研究方法 · 伦理","tag":"精读"},{"id":"exp-6","no":"06","title":"反应时法","tag":"精读"},{"id":"exp-7","no":"07","title":"传统心理物理学与心理量表法","tag":"精读"},{"id":"exp-8","no":"08","title":"信号检测论","tag":"精读"},{"id":"exp-9","no":"09","title":"听觉实验与视觉实验","tag":"精读"},{"id":"exp-10","no":"10","title":"知觉实验","tag":"精读"},{"id":"exp-11","no":"11","title":"学习与记忆实验","tag":"精读"},{"id":"exp-12","no":"12","title":"情绪 · 注意 · 思维实验","tag":"精读"},{"id":"exp-e13-0","no":"13","title":"实验设计大题八段式模板","tag":"模板"},{"id":"exp-e13-1","no":"13","title":"设计八段式例题 12 道 · 评分要点","tag":"例题"},{"id":"exp-e13-2","no":"13","title":"8 周打卡表","tag":"打卡"}]},{"id":"sm","name":"统计与测量","short":"统测","color":"#6B5B7A","soft":"#F5F2F8","desc":"统计 S1–S6 · 测量 M1–M4","modules":[{"id":"stat-1","no":"S1","title":"描述统计","tag":"精读"},{"id":"stat-2","no":"S2","title":"概率与抽样分布","tag":"精读"},{"id":"stat-3","no":"S3","title":"参数估计与假设检验","tag":"精读"},{"id":"stat-4","no":"S4","title":"t 检验","tag":"精读"},{"id":"stat-5","no":"S5","title":"方差分析","tag":"精读"},{"id":"stat-6","no":"S6","title":"回归 · 卡方 · 非参数","tag":"精读"},{"id":"meas-1","no":"M1","title":"经典测验理论（CTT）与信度","tag":"精读"},{"id":"meas-2","no":"M2","title":"效度","tag":"精读"},{"id":"meas-3","no":"M3","title":"项目分析 · 常模与分数解释","tag":"精读"},{"id":"meas-4","no":"M4","title":"测验编制与常见心理测验","tag":"精读"}]},{"id":"appx","name":"附录 · 参考资料","short":"附录","color":"#7A6A58","soft":"#F7F4EF","desc":"补充专题 · 不计入进度","ref":true,"modules":[{"id":"appx-1","no":"A","title":"TAT 与投射测验","tag":"测量"},{"id":"appx-2","no":"B","title":"CHC 与智力理论演进","tag":"能力"},{"id":"appx-3","no":"C","title":"推理与判断偏差","tag":"思维"},{"id":"appx-4","no":"D","title":"教育动机：成就目标与游戏化","tag":"教育"},{"id":"appx-5","no":"E","title":"知觉理论关系：格式塔 / FIT / 拓扑","tag":"知觉"},{"id":"appx-6","no":"F","title":"版本与资料说明","tag":"说明"},{"id":"appx-7","no":"G","title":"交互作用判定","tag":"实验"},{"id":"appx-8","no":"H","title":"实验范式与仪器速查","tag":"实验"}]}];
 const LS = "core312.v1";
 const state = Object.assign({done:[], last:null, fs:17, theme:"light", ann:{}}, read());
 function read(){ try { return JSON.parse(localStorage.getItem(LS)) || {}; } catch(e){ return {}; } }
@@ -4640,7 +4774,7 @@ function resetAll(){ if(confirm("确定清空所有进度与批注？")){ state.
 function shell(){
   applyTheme(); buildTabs();
   document.body.insertAdjacentHTML("afterbegin",
-   '<header class="top"><div class="top-row"><div class="logo">312</div><div class="brand">312核心 <span class="ver">v1.7</span><small>心理学考研 · 五科 + 附录</small></div>'+
+   '<header class="top"><div class="top-row"><div class="logo">312</div><div class="brand">312核心 <span class="ver">v1.8</span><small>心理学考研 · 五科 + 附录</small></div>'+
    '<button class="icon-btn" onclick="openSearch()">⌕</button><button class="icon-btn" onclick="go(\'settings\')">⚙</button></div>'+
    '<div class="tabs" id="tabs"></div></header>');
   buildTabs();

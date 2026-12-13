@@ -1,5 +1,7 @@
 # 312核心 · PWA 部署说明（GitHub Pages）
 
+> 当前包：**v1.8**（2026-12-13），Service Worker 缓存：`core312-v10`。
+
 ## 一、上传
 
 1. 打开 GitHub，新建仓库（Repository），名字建议 `312-core`，选 **Public**。
@@ -27,7 +29,7 @@ iPhone：Safari 打开同一网址 → 分享 → **添加到主屏幕**。
 
 ## 四、更新内容
 
-改完 `index.html` 后，把 `sw.js` 第一行的 `core312-v3` 改成 `core312-v4`
+改完 `index.html` 后，把 `sw.js` 第一行的 `core312-v10` 改成下一个版本号
 （每次更新都把数字加一），再上传覆盖，否则手机可能还在用旧缓存。
 
 ## 五、常见问题
