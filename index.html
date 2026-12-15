@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#8B1E3F">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<title>312核心 v1.11 · 心理学考研复习</title>
+<title>312核心 v1.12 · 心理学考研复习</title>
 <style>
 :root{
   --bg:#F7F5F1; --card:#FFFFFF; --ink:#1E1E1E; --sub:#6B665E; --line:#E6E1D8;
@@ -195,7 +195,8 @@ html[data-theme="mint"]{
 .ann-u.y{border-bottom:2px solid #D9A400}
 html[data-theme="dark"] .ann-h.y{background:rgba(255,214,64,.38)}
 .ann.has-note::after{content:"✎";font-size:10px;line-height:1;vertical-align:super;color:var(--accent);margin-left:1px;opacity:.9}
-.annbar{flex-wrap:wrap;justify-content:center;width:max-content}
+.annbar{flex-wrap:wrap;justify-content:center;width:max-content;pointer-events:none;visibility:hidden;opacity:0;transition:transform .18s ease,opacity .18s ease}
+.annbar.on{pointer-events:auto;visibility:visible;opacity:1}
 .annbar .ab{padding:5px 6px}
 .annbar .ab.note{flex-direction:row;gap:3px;padding:5px 8px}
 .annbar .sw.y{background:rgba(255,214,64,.78)}
@@ -4388,15 +4389,19 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <p class="tip"><b>不要做三方横向对比</b>：格式塔讲组织、FIT 讲绑定、拓扑讲基元，层次不同；硬比「谁对谁错」是伪问题。考试分别考格式塔原则和 FIT，不会要求三者对比。</p>
 </div></template>
 
-<template id="doc-appx-6" data-subject="appx"><div class="doc" data-title="版本与资料说明"><p class="lead">312核心 v1.11 · 2026-12-15。本页说明这一版改了什么、资料从哪里来、哪些地方做过纠错。</p>
-<h3 class="sec"><span>一</span>v1.11 新增 / 修订（2026-12-15）</h3>
+<template id="doc-appx-6" data-subject="appx"><div class="doc" data-title="版本与资料说明"><p class="lead">312核心 v1.12 · 2026-12-15。本页说明这一版改了什么、资料从哪里来、哪些地方做过纠错。</p>
+<h3 class="sec"><span>一</span>v1.12 修复（2026-12-15）</h3>
+<ul class="mini">
+<li><b>底部标注栏</b>：隐藏时不再覆盖底部“上一单元 / 下一单元”导航；只有选中文字、标注栏显示时才可点击。</li>
+</ul>
+<h3 class="sec"><span>二</span>v1.11 新增 / 修订（2026-12-15）</h3>
 <ul class="mini">
 <li><b>背景底色</b>：新增<b>象牙白</b>、<b>薄荷绿</b>，设置页四选一（纸白 / 象牙白 / 薄荷绿 / 深色）。</li>
 <li><b>高亮与下划线</b>：加入<b>亮黄色</b>，由红 / 蓝两色扩为红 / 黄 / 蓝三色；旧批注保留。</li>
 <li><b>批注</b>：选中文字点“✎ 批注”可直接写；点已有高亮可写、改、删批注或清除标记。</li>
 <li><b>批注导出</b>：设置页“批注”行可导出 .txt，按科目 / 单元分组，含原文、颜色与批注。</li>
 </ul>
-<h3 class="sec"><span>二</span>v1.10 新增 / 修订（2026-12-15）</h3>
+<h3 class="sec"><span>三</span>v1.10 新增 / 修订（2026-12-15）</h3>
 <ul class="mini">
 <li><b>普心 06 记忆</b>：补短时记忆存储与提取（维持性/精细复述、组块化、Sternberg 三扫描模型）、工作记忆四成分细表、短时记忆 vs 工作记忆对照。</li>
 <li><b>普心 07 思维</b>：布鲁纳四策略拆成四行；问题解决策略补“选择性搜索”与五类启发式；表象补种类/作用。</li>
@@ -4404,14 +4409,14 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>普心 13 社会心理</b>：新增“主观题速查”：2022–2025 真题 4 题 + 高频模拟 8 题。</li>
 <li><b>实验 E13 #23</b>：补“组内再随机分文本”与“准实验≠换统计”。</li>
 </ul>
-<h3 class="sec"><span>三</span>v1.9 新增 / 修订（2026-12-14）</h3>
+<h3 class="sec"><span>四</span>v1.9 新增 / 修订（2026-12-14）</h3>
 <ul class="mini">
 <li><b>实验 E3</b>：拉丁方补“不完全平衡 / 4!＝24 种全排列 / 两方阵 8 种顺序”的辨析。</li>
 <li><b>实验 E13 #08</b>：补 32 人（4 序列 × 8 人）与同效力被试间约 128 人。</li>
 <li><b>实验 E13 #49</b>：冷压四件套、疼痛阈限 vs 疼痛耐受。</li>
 <li><b>附录 H</b>：补 Go/No-Go、CNV；补 IGT 1994、GNAT 2001、EAST 2003；补指标易混提示；新增“疼痛与应激诱导速查”。</li>
 </ul>
-<h3 class="sec"><span>四</span>v1.8 新增 / 修订（2026-12-13）</h3>
+<h3 class="sec"><span>五</span>v1.8 新增 / 修订（2026-12-13）</h3>
 <ul class="mini">
 <li><b>统计 S2</b>：补二项分布（适用条件、分布律、E/D、正态/泊松近似、比率标准误）。</li>
 <li><b>统计 S3</b>：补样本量估算的两种“最低”与“df 大者说了算”。</li>
@@ -4419,7 +4424,7 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>实验 E3</b>：补 2×2 与 2×2×3 的效应数与读法（2×2×3 为 7 个 F，不是 8 个）。</li>
 <li><b>附录 H</b>：新增实验范式与仪器速查总表（范式—IV→DV—结论—星级；仪器—测量对象—考点）。</li>
 </ul>
-<h3 class="sec"><span>五</span>v1.7 新增 / 修订（2026-12-11）</h3>
+<h3 class="sec"><span>六</span>v1.7 新增 / 修订（2026-12-11）</h3>
 <ul class="mini">
 <li><b>实验 E5 学科史</b>：补四流派对比表（构造主义 / 行为主义 / 格式塔 / 信息加工）与方法论三次转向。</li>
 <li><b>实验 E12 注意</b>：补 Flanker 与 Simon 两个冲突范式。</li>
@@ -4427,7 +4432,7 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>实验 E3</b>：补拉丁方奇偶规则（奇数一个方阵，偶数两个方阵）。</li>
 <li><b>实验 E13 模板</b>：补情绪/风险决策工具箱（BART、IGT、延迟折扣、DOSPERT；安慰剂组、状态版 PANAS、操纵检查）。</li>
 </ul>
-<h3 class="sec"><span>六</span>v1.6 新增 / 修订（2026-12-11）</h3>
+<h3 class="sec"><span>七</span>v1.6 新增 / 修订（2026-12-11）</h3>
 <ul class="mini">
 <li><b>统计 S1</b>：补肯德尔 W 和谐系数（W / U / τ 辨析、无重复与重复等级公式、χ² 显著性）。</li>
 <li><b>测量 M3</b>：补内容参照（标准 / 范围参照）与常模参照对照，区分百分等级与正确百分数。</li>
@@ -4435,7 +4440,7 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>统计 S6</b>：非参数表补中数检验，并说明其效力低于秩和检验。</li>
 <li><b>实验 exp-7</b>：补差别阈限直线内插公式与完整算例（75% / 25% 点）。</li>
 </ul>
-<h3 class="sec"><span>七</span>v1.5 新增 / 修订（2026-12-07）</h3>
+<h3 class="sec"><span>八</span>v1.5 新增 / 修订（2026-12-07）</h3>
 <ul class="mini">
 <li><b>普心 07 思维</b>：表象与想象完整块（表象三特征、心理旋转 / 扫描、双重编码、想象功能与种类、黏合 / 夸张 / 典型化）。</li>
 <li><b>普心 10 动机</b>：SDT 外部动机内化四调节（外部→内摄→认同→整合→内部动机）与三种基本需要。</li>
@@ -4446,7 +4451,7 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>发展 发00</b>：发展心理学史时间轴（普莱尔 1882、霍尔、何林渥斯 1927、1957 年鉴、贝尔特斯）。</li>
 <li><b>版面修正</b>：清理模板末尾空的 sec / chap 分隔符与多余空行；发展史时间轴改为双列，减少空白占用。</li>
 </ul>
-<h3 class="sec"><span>八</span>v1.4 新增 / 修订（2026-12-06）</h3>
+<h3 class="sec"><span>九</span>v1.4 新增 / 修订（2026-12-06）</h3>
 <ul class="mini">
 <li><b>发展 发19b</b>：儿童脑机能与脑电发展（5–6 岁 α/θ 斗争、13–14 岁结束、脑重、枕颞顶额、单侧化、EEG 基础）。</li>
 <li><b>教育 教28</b>：心智技能三理论（加里培林五阶段、冯忠良三阶段、安德森三阶段）及对应关系。</li>
@@ -4457,14 +4462,14 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>测量 M3</b>：补大写 D（项目区分度）与小写 d（效应量）对照。</li>
 <li><b>统计 S6</b>：补非参数家族边界（χ²、Spearman；Wilcoxon signed-rank / rank-sum）。</li>
 </ul>
-<h3 class="sec"><span>九</span>v1.3 新增 / 修订（2026-12-04）</h3>
+<h3 class="sec"><span>十</span>v1.3 新增 / 修订（2026-12-04）</h3>
 <ul class="mini">
 <li><b>实验 E12 情绪</b>：补三类测量指标（生理 / 表情 / 主观行为）、诱导 / Stroop / 启动三范式、IAPS 的材料定位、四种情绪理论因果链。</li>
 <li><b>实验 E12 注意</b>：补“注意七范式”总表（双耳分听、Stroop、线索化、视觉搜索、RSVP、负启动、持续注意）的自变量、指标与结论。</li>
 <li><b>教育 教11 建构主义</b>：补三观、思想渊源谱系（哲学 / 心理学 / 教育学），并标出“杜威属于、桑代克不属于”的真题辨析。</li>
 <li><b>统计 S1 相关</b>：补二列相关、φ 相关（含四格表公式与 φ²＝χ²/n）和“四种相关决策树”。</li>
 </ul>
-<h3 class="sec"><span>十</span>v1.2 新增 / 修订（2026-12-04）</h3>
+<h3 class="sec"><span>十一</span>v1.2 新增 / 修订（2026-12-04）</h3>
 <ul class="mini">
 <li><b>实验 E2</b>：控制六法统一为消除、恒定、抵消平衡、匹配、随机化、统计控制；抵消平衡下含 ABBA / 组间 / 拉丁方。</li>
 <li><b>实验 E3</b>：补符号体系（X / O / R）与所罗门四组四行排法、读法。</li>
@@ -4474,7 +4479,7 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>统计 S3/S5</b>：补 2×2 错误表与 ω² 校正说明。</li>
 <li><b>附录 G</b>：交互作用判定（平行线、差值差、简单效应）。</li>
 </ul>
-<h3 class="sec"><span>十一</span>v1.1 新增（正文）</h3>
+<h3 class="sec"><span>十二</span>v1.1 新增（正文）</h3>
 <ul class="mini">
 <li><b>普心 06 记忆</b>：DRM 范式由一段话扩为完整考点（流程、结果、两套解释、易错）。</li>
 <li><b>普心 10 动机</b>：补「外部奖励不总是有害」——控制性 vs 信息性、CET、三个经典实验、边界。</li>
@@ -4486,7 +4491,7 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>教育 学习理论</b>：补「经典 vs 操作」「巴甫洛夫 → 班杜拉」两张对比表。</li>
 <li><b>普心 03 注意</b>：衰减模型标为「中期」，补注意分配条件与 Stroop 证据。</li>
 </ul>
-<h3 class="sec"><span>十二</span>附录（本部分）</h3>
+<h3 class="sec"><span>十三</span>附录（本部分）</h3>
 <ul class="mini">
 <li><b>TAT 与投射测验</b>：编制、张数、施测、需要—压力、罗夏对比、评价。</li>
 <li><b>CHC 与智力理论演进</b>：三层编号、三代演进、五组易混对比。</li>
@@ -4496,7 +4501,7 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li><b>交互作用判定</b>：平行线、差值差、简单效应；单因素无交互。</li>
 <li><b>实验范式与仪器速查</b>：范式—IV→DV—结论—星级；仪器—测量对象—考点；疼痛与应激诱导参数。</li>
 </ul>
-<h3 class="sec"><span>十三</span>纠错记录</h3>
+<h3 class="sec"><span>十四</span>纠错记录</h3>
 <ul class="mini">
 <li>吉尔福特三维结构：标准为 <b>5×4×6=120</b>，不是 6×4×6=144。</li>
 <li>沃森四卡片：标准规则为「元音 → 偶数」，正确翻 <b>A 和 7</b>，不是「字母 → 数字」。</li>
@@ -4504,11 +4509,11 @@ r²＝0.30 只表示解释 30%，不能说“x 决定 y”。回归宜内插，<
 <li>「原型匹配＝自上而下」不是标准结论，正文已改为「依赖已有知识经验，可联系自上而下」。</li>
 <li>实验 E2 控制六法：统一为「消除、恒定、抵消平衡、匹配、随机化、统计控制」；抵消平衡下含 ABBA / 组间抵消 / 拉丁方，匹配法单列。</li>
 </ul>
-<h3 class="sec"><span>十四</span>资料与使用</h3>
+<h3 class="sec"><span>十五</span>资料与使用</h3>
 <p>正文与附录参考了现有框架卡、易混表、诊断手册、测量/实验讲义，以及 2026-11-10 至 11-15 的播客 PDF。播客由 AI 生成，已按教材口径核对；仍建议以教材与真题为准。</p>
 <p><b>使用顺序</b>：先正文五科，再按需查附录；附录不计入「已掌握」进度，不要求逐页背诵。</p>
-<p><b>批注</b>：v1.11 在部分模块插入了新内容，旧批注的字符偏移可能移位；若发现高亮错位，清除该条重标即可。v1.0 / v1.2 / v1.3 / v1.4 / v1.5 / v1.6 / v1.7 / v1.8 / v1.9 / v1.10 备份保留，可回退。</p>
-<p class="foot">备份：<code>备份/312核心-v1.0-2026-11-15.html</code>、<code>备份/312核心-v1.2-2026-12-04.html</code>、<code>备份/312核心-v1.3-2026-12-04.html</code>、<code>备份/312核心-v1.4-2026-12-06.html</code>、<code>备份/312核心-v1.5b-2026-12-11.html</code>、<code>备份/312核心-v1.6-2026-12-11.html</code>、<code>备份/312核心-v1.7-2026-12-11.html</code>、<code>备份/312核心-v1.8-2026-12-13.html</code>、<code>备份/312核心-v1.9-2026-12-14.html</code>、<code>备份/312核心-v1.10-2026-12-15.html</code>。本版只改内容与附录，不改批注与进度数据结构（localStorage 键仍为 <code>core312.v1</code>）。</p>
+<p><b>批注</b>：v1.12 在部分模块插入了新内容，旧批注的字符偏移可能移位；若发现高亮错位，清除该条重标即可。v1.0 / v1.2 / v1.3 / v1.4 / v1.5 / v1.6 / v1.7 / v1.8 / v1.9 / v1.10 / v1.11 备份保留，可回退。</p>
+<p class="foot">备份：<code>备份/312核心-v1.0-2026-11-15.html</code>、<code>备份/312核心-v1.2-2026-12-04.html</code>、<code>备份/312核心-v1.3-2026-12-04.html</code>、<code>备份/312核心-v1.4-2026-12-06.html</code>、<code>备份/312核心-v1.5b-2026-12-11.html</code>、<code>备份/312核心-v1.6-2026-12-11.html</code>、<code>备份/312核心-v1.7-2026-12-11.html</code>、<code>备份/312核心-v1.8-2026-12-13.html</code>、<code>备份/312核心-v1.9-2026-12-14.html</code>、<code>备份/312核心-v1.10-2026-12-15.html</code>、<code>备份/312核心-v1.11-2026-12-15.html</code>。本版只改内容与附录，不改批注与进度数据结构（localStorage 键仍为 <code>core312.v1</code>）。</p>
 </div></template>
 
 <template id="doc-appx-7" data-subject="appx"><div class="doc" data-title="交互作用判定"><p class="lead">交互作用不属于“必须有的设计”，而是两个自变量联合作用的方式；多因素设计只是给了检验它的资格。判断核心：看“差值的差”，或看两条线是否平行。</p>
@@ -5055,7 +5060,7 @@ function resetAll(){ if(confirm("确定清空所有进度与批注？")){ state.
 function shell(){
   applyTheme(); buildTabs();
   document.body.insertAdjacentHTML("afterbegin",
-   '<header class="top"><div class="top-row"><div class="logo">312</div><div class="brand">312核心 <span class="ver">v1.11</span><small>心理学考研 · 五科 + 附录</small></div>'+
+   '<header class="top"><div class="top-row"><div class="logo">312</div><div class="brand">312核心 <span class="ver">v1.12</span><small>心理学考研 · 五科 + 附录</small></div>'+
    '<button class="icon-btn" onclick="openSearch()">⌕</button><button class="icon-btn" onclick="go(\'settings\')">⚙</button></div>'+
    '<div class="tabs" id="tabs"></div></header>');
   buildTabs();
